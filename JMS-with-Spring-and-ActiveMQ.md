@@ -1,6 +1,6 @@
 Welcome to the asynchronous-spring-rest-api-jms-activemq wiki!
 
-> In this project, Spring controller interact with JMS and ActiveMQ. There is a message producers, while at the other end the messages is expected asynchronously by a consumer> 
+> In this project, Spring controller interact with JMS and ActiveMQ. There is a message producers, while at the other end the messages is expected asynchronously by a consumer 
 
 ***
 
